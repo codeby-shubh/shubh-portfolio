@@ -1,0 +1,135 @@
+/* General Styles */
+.about {
+    background-color: #161513;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    gap: 2rem;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+  }
+   /* Title Section */
+  .about-title h1::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #ff8c00, #ff00ff);
+    margin: 0.5rem auto 0;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+ 
+  
+  
+  .about-title h1 {
+    font-size: 2.5rem;
+    color: #dbdbdb; /* Peach color */
+    margin-bottom: 1rem;
+  }
+  
+
+  
+  /* Main Content */
+  .about-sections {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  /* Left Section */
+  .about-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .about-left img {
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    overflow-clip-margin: content-box;
+    overflow: clip;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+  }
+  
+  .about-left img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Right Section */
+  .about-right {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .about-para p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    text-align: justify;
+  }
+  
+  /* Skills Section */
+  .about-skills {
+    display: flex;
+    flex-direction: column;
+    
+  }
+  
+  .about-skill {
+    display: flex;
+    flex-direction: column;
+    /* gap: 0.5rem; */
+    transition: transform 0.4s ease, background-color 0.4s ease;
+  }
+  
+  .about-skill:hover {
+    transform: scale(1.05);
+  }
+  
+  .about-skill p {
+    font-size: 1.0rem;
+    margin: 0;
+    color: #fff;
+  }
+  
+  .about-skill hr {
+    height: 5px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #df8908, #b415ff);
+    transition: all 0.4s ease;
+  }
+  
+  .about-skill:hover hr {
+    transform: scaleX(1.1);
+    background: linear-gradient(90deg, #ff8c00, #9400d3);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .about-sections {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .about-left,
+    .about-right {
+      flex: unset;
+      width: 100%;
+    }
+  
+    .about-left img {
+      width: 80%;
+    }
+  }
+  

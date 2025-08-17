@@ -1,0 +1,190 @@
+/* General styling for the My Work section */
+.mywok {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  margin: 80px 20px;
+  padding: 40px 15px;
+  text-align: center;
+}
+
+.mywork-title {
+  position: relative;
+}
+
+.mywork-title h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  padding: 0px 15px;
+}
+
+.mywork-title h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, #6a5af9, #4fc3f7);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.mywork-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  justify-items: center;
+}
+
+.work-item {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.work-image {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.work-item:hover .work-image {
+  transform: scale(1.1);
+  border: 3px solid #007bff;
+  box-shadow: 0 12px 20px rgba(0, 123, 255, 0.5);
+}
+
+/* Ensure the overlay does not block clicks */
+.work-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: white;
+  text-align: center;
+  border-radius: 15px;
+  pointer-events: none; /* Ensures clicks pass through to the image */
+}
+
+.work-item:hover .work-overlay {
+  opacity: 1;
+}
+
+.work-overlay h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.work-overlay p {
+  font-size: 1.2rem;
+}
+
+/* Zoomed Image View */
+.zoomed-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.zoomed-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zoomed-image {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+/* Move close button to the top-right corner of the zoomed image */
+.menuclose {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 5px;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.menuclose:hover {
+  transform: scale(1.1);
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+  .mywork-title h1 {
+      font-size: 2rem;
+  }
+
+  .mywork-container {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+  }
+
+  .work-overlay h3 {
+      font-size: 1.5rem;
+  }
+
+  .work-overlay p {
+      font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mywok {
+      gap: 30px;
+      margin: 20px 10px;
+      padding: 15px 5px;
+  }
+
+  .mywork-title h1 {
+      font-size: 1.8rem;
+  }
+
+  .mywork-container {
+      grid-template-columns: 1fr;
+      gap: 15px;
+  }
+
+  .menuclose {
+      width: 30px;
+      top: 5px;
+      right: 5px;
+  }
+
+  .work-overlay h3 {
+      font-size: 1.3rem;
+  }
+
+  .work-overlay p {
+      font-size: 0.9rem;
+  }
+}
