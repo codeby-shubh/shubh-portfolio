@@ -1,8 +1,51 @@
-# React + Vite
+# 🌐 Shubh's Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal developer portfolio built using **React.js** and deployed on **Netlify**.  
+This portfolio showcases my skills, projects, and achievements in web development.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Responsive design (mobile-first)
+- Smooth navigation with React Router
+- Modern UI built with Tailwind CSS
+- Deployed on Netlify
+- Projects and skills showcased clearly
+- Contact section with links to GitHub, LinkedIn, etc.
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Tailwind CSS, React Router  
+- **Deployment:** Netlify  
+- **Version Control:** Git & GitHub  
+
+---
+
+## 📸 Live Demo
+🔗 [View Portfolio](https://shubh-portfolio-dev.netlify.app/)
+
+---
+
+## 📂 Project Structure
+├── public/ # Static assets
+├── src/
+│ ├── components/ # Reusable UI components
+│ ├── pages/ # Portfolio pages (Home, About, Projects, Contact)
+│ ├── assets/ # Images, icons, etc.
+│ ├── App.js # Main app entry point
+│ └── index.js # React DOM entry
+└── package.json
+
+
+---
+
+## 📬 Contact
+- **Email:** your-email@example.com  
+- **LinkedIn:** [linkedin.com/in/yourprofile](#)  
+- **GitHub:** [github.com/yourusername](#)
+
+---
+
+## 📝 License
+This project is licensed under the **MIT License** – feel free to use and customize.
